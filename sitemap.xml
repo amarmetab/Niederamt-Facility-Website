@@ -1,4 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.niederamt-facility.ch/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.niederamt-facility.ch/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.niederamt-facility.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.niederamt-facility.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.niederamt-facility.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.niederamt-facility.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://www.niederamt-facility.ch/?lang=rm"/>
+  </url>
+  <url>
+    <loc>https://www.niederamt-facility.ch/?lang=en</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.niederamt-facility.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.niederamt-facility.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.niederamt-facility.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.niederamt-facility.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://www.niederamt-facility.ch/?lang=rm"/>
+  </url>
+  <url>
+    <loc>https://www.niederamt-facility.ch/?lang=fr</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.niederamt-facility.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.niederamt-facility.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.niederamt-facility.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.niederamt-facility.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://www.niederamt-facility.ch/?lang=rm"/>
+  </url>
+  <url>
+    <loc>https://www.niederamt-facility.ch/?lang=it</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.niederamt-facility.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.niederamt-facility.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.niederamt-facility.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.niederamt-facility.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://www.niederamt-facility.ch/?lang=rm"/>
+  </url>
+  <url>
+    <loc>https://www.niederamt-facility.ch/?lang=rm</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.niederamt-facility.ch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.niederamt-facility.ch/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.niederamt-facility.ch/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.niederamt-facility.ch/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="rm" href="https://www.niederamt-facility.ch/?lang=rm"/>
+  </url>
 </urlset>
